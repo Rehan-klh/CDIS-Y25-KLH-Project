@@ -1,0 +1,20 @@
+[
+  {
+    "key": "covers/midnight-library.svg",
+    "bookId": "book-001",
+    "storage": "frontend local cover illustration",
+    "mock": true
+  },
+  {
+    "key": "covers/atomic-habits.svg",
+    "bookId": "book-002",
+    "storage": "frontend local cover illustration",
+    "mock": true
+  },
+  {
+    "key": "covers/project-hail-mary.svg",
+    "bookId": "book-004",
+    "storage": "frontend local cover illustration",
+    "mock": true
+  }
+]

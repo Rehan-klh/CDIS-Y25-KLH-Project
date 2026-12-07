@@ -1,0 +1,5 @@
+[
+  { "time": "09:42:18", "level": "INFO", "message": "GET /api/books — 200 · 38 ms" },
+  { "time": "09:41:06", "level": "INFO", "message": "Loan issued for The Midnight Library" },
+  { "time": "09:38:52", "level": "WARN", "message": "One title has limited availability" }
+]

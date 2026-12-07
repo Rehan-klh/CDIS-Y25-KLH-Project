@@ -1,0 +1,5 @@
+[
+  { "label": "API availability", "value": "99.98%", "change": "sample" },
+  { "label": "Requests today", "value": "1,284", "change": "+12.4%" },
+  { "label": "Average response", "value": "142 ms", "change": "-8 ms" }
+]

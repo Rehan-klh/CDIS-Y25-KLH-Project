@@ -1,0 +1,13 @@
+FROM maven:3.9-eclipse-temurin-17 AS build
+WORKDIR /workspace
+COPY pom.xml .
+COPY src ./src
+RUN mvn -B -DskipTests package
+
+FROM eclipse-temurin:17-jre
+WORKDIR /app
+COPY --from=build /workspace/target/folio-library-api-1.0.0.jar app.jar
+COPY data ./data
+EXPOSE 8080
+ENV APP_DATA_DIR=/app/data
+ENTRYPOINT ["java", "-jar", "/app/app.jar"]

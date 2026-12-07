@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ec2",
+    "name": "Amazon EC2",
+    "group": "Compute",
+    "status": "Simulated",
+    "description": "Virtual machines that host the web and API tiers in the reference design.",
+    "mockFile": "infrastructure.json",
+    "icon": "server"
+  },
+  {
+    "id": "autoscaling",
+    "name": "EC2 Auto Scaling",
+    "group": "Compute",
+    "status": "Simulated",
+    "description": "Reference capacity policy for adding or removing app instances.",
+    "mockFile": "infrastructure.json",
+    "icon": "scaling"
+  },
+  {
+    "id": "alb",
+    "name": "Application Load Balancer",
+    "group": "Networking",
+    "status": "Simulated",
+    "description": "Reference request routing from readers to the application tier.",
+    "mockFile": "infrastructure.json",
+    "icon": "route"
+  },
+  {
+    "id": "vpc",
+    "name": "Amazon VPC",
+    "group": "Networking",
+    "status": "Simulated",
+    "description": "Reference private network boundary, subnets, and security groups.",
+    "mockFile": "infrastructure.json",
+    "icon": "network"
+  },
+  {
+    "id": "rds",
+    "name": "Amazon RDS (MySQL)",
+    "group": "Data",
+    "status": "JSON-backed",
+    "description": "Local JSON files stand in for the structured library database.",
+    "mockFile": "books.json, users.json, loans.json",
+    "icon": "database"
+  },
+  {
+    "id": "s3",
+    "name": "Amazon S3",
+    "group": "Storage",
+    "status": "JSON-backed",
+    "description": "Local cover artwork and a JSON object inventory stand in for a bucket.",
+    "mockFile": "s3-objects.json",
+    "icon": "bucket"
+  },
+  {
+    "id": "cloudwatch",
+    "name": "Amazon CloudWatch",
+    "group": "Monitoring",
+    "status": "JSON-backed",
+    "description": "Sample metrics and log events are read from local JSON files.",
+    "mockFile": "cloudwatch-metrics.json, cloudwatch-logs.json",
+    "icon": "activity"
+  }
+]

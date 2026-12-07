@@ -1,0 +1,22 @@
+{
+  "flow": [
+    "Readers",
+    "Application Load Balancer",
+    "EC2 Auto Scaling Group",
+    "Spring Boot API",
+    "RDS (MySQL) private data tier"
+  ],
+  "network": {
+    "vpc": "folio-demo-vpc",
+    "subnets": ["public-edge-a", "private-app-a", "private-data-a"],
+    "internetGateway": "Internet Gateway (reference only)",
+    "securityGroups": ["alb-to-app", "app-to-data"],
+    "iam": "Least-privilege app role (reference only)"
+  },
+  "capacity": {
+    "minimumInstances": 2,
+    "desiredInstances": 2,
+    "maximumInstances": 4,
+    "note": "Illustrative values only; no AWS resources are provisioned."
+  }
+}
